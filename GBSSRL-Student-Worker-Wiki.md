@@ -2,7 +2,8 @@ Welcome to the GBSSRL! This wiki will provide some basic steps for getting start
 
 ### First day in the office 
 * Create a github account - https://github.com/join
-* Send Emily your username so you can be added to the NBMG github group. You'll also be added to our [teamup](https://teamup.com/ksf11vxhxjv9bpof6v) calendar.
+* Create a teamup account - https://teamup.com/register/
+* Send Emily your github username and the email you used to sign up with Teamup so you can be added to the NBMG github groups. 
 * Once you are added to Teamup, sign in and add your work schedule to the calendar. Try to anticipate your schedule for the next month, including school breaks and holidays that you will need to take off.
 
 
